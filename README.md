@@ -1,6 +1,6 @@
 # Abbellimenti per Cinnamon
 
-Sito: https://ugeen65.github.io/cinnamon-zoom/
+**🌐 Sito: [ugeen65.github.io/cinnamon-zoom](https://ugeen65.github.io/cinnamon-zoom/)**
 
 ## Cinnamon-zoom
 
