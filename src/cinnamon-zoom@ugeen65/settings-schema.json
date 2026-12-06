@@ -1,0 +1,49 @@
+{
+    "head-apps": { "type": "header", "description": "Applicazioni" },
+    "pinned-apps": {
+        "type": "entry",
+        "default": "nemo.desktop,firefox.desktop,org.gnome.Terminal.desktop,mintinstall.desktop,cinnamon-settings.desktop",
+        "description": "App fissate nel dock (file .desktop separati da virgola)",
+        "tooltip": "Puoi anche aggiungerle o toglierle con il tasto destro su un'icona del dock."
+    },
+    "icon-size": {
+        "type": "spinbutton", "default": 0, "min": 0, "max": 128, "step": 2, "units": "px",
+        "description": "Dimensione icone (0 = automatica in base al pannello)"
+    },
+    "spacing": {
+        "type": "spinbutton", "default": 4, "min": 0, "max": 32, "step": 1, "units": "px",
+        "description": "Spazio tra le icone"
+    },
+
+    "head-zoom": { "type": "header", "description": "Zoom (ingrandimento)" },
+    "zoom-enabled": { "type": "switch", "default": true, "description": "Ingrandisci le icone al passaggio del mouse" },
+    "zoom-factor": {
+        "type": "scale", "default": 1.7, "min": 1.1, "max": 2.5, "step": 0.05,
+        "description": "Fattore di ingrandimento massimo", "dependency": "zoom-enabled"
+    },
+    "zoom-range": {
+        "type": "spinbutton", "default": 3, "min": 1, "max": 8, "step": 0.5, "units": "icone",
+        "description": "Ampiezza dell'effetto (icone vicine coinvolte)", "dependency": "zoom-enabled"
+    },
+    "zoom-spread": {
+        "type": "switch", "default": true,
+        "description": "Allarga le icone vicine invece di sovrapporle (effetto macOS)", "dependency": "zoom-enabled"
+    },
+    "zoom-duration": {
+        "type": "spinbutton", "default": 150, "min": 0, "max": 1000, "step": 10, "units": "ms",
+        "description": "Durata dell'animazione di zoom", "dependency": "zoom-enabled"
+    },
+
+    "head-anim": { "type": "header", "description": "Animazioni" },
+    "bounce-launch": { "type": "switch", "default": true, "description": "Rimbalzo quando avvii un'applicazione" },
+    "bounce-urgent": { "type": "switch", "default": true, "description": "Rimbalzo quando un'applicazione chiede attenzione" },
+    "bounce-height": {
+        "type": "scale", "default": 0.6, "min": 0.2, "max": 1.5, "step": 0.05,
+        "description": "Altezza del rimbalzo (rispetto all'icona)"
+    },
+
+    "head-look": { "type": "header", "description": "Aspetto" },
+    "show-indicators": { "type": "switch", "default": true, "description": "Mostra un punto per ogni finestra aperta (max 3)" },
+    "dock-background": { "type": "switch", "default": true, "description": "Sfondo arrotondato semitrasparente dietro le icone" },
+    "click-minimize": { "type": "switch", "default": true, "description": "Clic sull'app già attiva = minimizza" }
+}

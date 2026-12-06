@@ -1,0 +1,7 @@
+{
+    "uuid": "cinnamon-zoom-panel@ugeen65",
+    "name": "Cinnamon-zoom (pannello)",
+    "description": "Effetti in stile Plank sulle icone già presenti nel pannello di Cinnamon: zoom al passaggio del mouse, rimbalzo all'avvio e quando un'app chiede attenzione.",
+    "version": "0.1.1",
+    "cinnamon-version": ["5.8", "6.0", "6.2", "6.4", "6.6"]
+}

@@ -1,0 +1,47 @@
+:root{--bg:#f6f4f1;--card:#fff;--ink:#1f1d1a;--muted:#6b665f;--accent:#c8553d;--accent-dark:#a3412d;--line:#e4e0da;--code:#2a2724}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a19;--card:#252321;--ink:#f1ede8;--muted:#a8a29a;--line:#3a3734;--code:#121110}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Ubuntu,Cantarell,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--accent)}a:hover{color:var(--accent-dark)}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.25rem}
+.brand{font-weight:700;text-decoration:none;color:var(--ink);font-size:1.1rem}
+nav a{margin-left:1.1rem;text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.wrap{max-width:900px;margin:0 auto;padding:0 1.25rem}
+.hero{padding:3rem 0 1.5rem;text-align:center}
+.hero h1{font-size:2.3rem;line-height:1.2;margin:0 0 .6rem}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:620px;margin:0 auto 1.5rem}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;padding:.75rem 1.4rem;border-radius:10px;font-weight:600}
+.btn:hover{background:var(--accent-dark)}
+.btn.ghost{background:transparent;color:var(--accent)!important;border:2px solid var(--accent)}
+.btn.ghost:hover{background:var(--accent);color:#fff!important}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.small{font-size:.9rem;color:var(--muted)}
+section{margin:2.5rem 0}
+h2{font-size:1.5rem;margin:0 0 .8rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem;display:flex;flex-direction:column}
+.card h3{margin:.6rem 0 .3rem}.card p{color:var(--muted);margin:0 0 1rem;flex:1}
+.card.soon{opacity:.6;border-style:dashed}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;background:var(--line);color:var(--muted);padding:.1rem .55rem;border-radius:99px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.demo svg{max-width:100%;height:auto}
+.shot{background:var(--card);border:2px dashed var(--line);border-radius:14px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:1rem}
+.shot img{max-width:100%;border-radius:10px}
+.features{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.features li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.features b{display:block;margin-bottom:.2rem}
+pre{background:var(--code);color:#f1ede8;padding:1rem;border-radius:10px;overflow-x:auto;font-size:.92rem}
+code{font-family:ui-monospace,"DejaVu Sans Mono",monospace}
+p code,li code{background:var(--line);padding:.05rem .35rem;border-radius:5px;font-size:.9em}
+ol li{margin-bottom:.5rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;color:var(--muted);font-size:.9rem;text-align:center}
+/* animazione dimostrativa del dock */
+.dock .ic{transform-box:fill-box;transform-origin:50% 100%;animation:z 6s ease-in-out infinite}
+.dock .i1{animation-name:z1}.dock .i2{animation-name:z2}.dock .i3{animation-name:z3}.dock .i4{animation-name:z4}.dock .i5{animation-name:z5}
+@keyframes z1{0%,100%{transform:scale(1)}20%{transform:scale(1.6)}40%{transform:scale(1.25)}60%{transform:scale(1)}}
+@keyframes z2{0%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(1.6)}60%{transform:scale(1.25)}80%{transform:scale(1)}}
+@keyframes z3{0%,100%{transform:scale(1)}40%{transform:scale(1.25)}60%{transform:scale(1.6)}80%{transform:scale(1.25)}}
+@keyframes z4{0%,40%,100%{transform:scale(1)}60%{transform:scale(1.25)}80%{transform:scale(1.6)}}
+@keyframes z5{0%,60%,100%{transform:scale(1)}80%{transform:scale(1.25)}90%{transform:scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.dock .ic{animation:none}}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinnamon-zoom: effetti in stile Plank per il pannello Cinnamon</title>
+<meta name="description" content="Zoom delle icone al passaggio del mouse e rimbalzo all'avvio delle app, sul pannello di Cinnamon. Gratis.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../">Abbellimenti per Cinnamon</a>
+  <nav><a href="../">Home</a><a href="../cinnamon-zoom/">Cinnamon-zoom</a><a href="https://github.com/ugeen65/cinnamon-zoom">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero">
+  <h1>Cinnamon-zoom</h1>
+  <p>Gli effetti di Plank sul tuo pannello Cinnamon: le icone si ingrandiscono al passaggio del mouse e rimbalzano quando avvii un'app.</p>
+  <div class="btns">
+    <a class="btn" href="../downloads/cinnamon-zoom.zip" download>Scarica Cinnamon-zoom (zip)</a>
+    <a class="btn ghost" href="#installazione">Come si installa</a>
+  </div>
+  <p class="small">Versione 0.1.1 · Cinnamon 5.8 – 6.6 · gratis e open source</p>
+</div>
+
+<section class="demo"><svg class="dock" viewBox="0 0 520 170" role="img" aria-label="Disegno di un pannello con le icone che si ingrandiscono al passaggio del mouse">
+  <rect x="40" y="110" width="440" height="52" rx="14" fill="#3a3734" opacity=".85"/>
+  <g class="ic i1"><rect x="78" y="116" width="40" height="40" rx="10" fill="#e07a5f"/></g>
+  <g class="ic i2"><rect x="148" y="116" width="40" height="40" rx="10" fill="#81b29a"/></g>
+  <g class="ic i3"><rect x="218" y="116" width="40" height="40" rx="10" fill="#f2cc8f"/></g>
+  <g class="ic i4"><rect x="288" y="116" width="40" height="40" rx="10" fill="#3d5a80"/></g>
+  <g class="ic i5"><rect x="358" y="116" width="40" height="40" rx="10" fill="#9a8c98"/></g>
+  <circle cx="98" cy="160" r="2.5" fill="#f1ede8"/><circle cx="238" cy="160" r="2.5" fill="#f1ede8"/>
+  <rect x="418" y="122" width="44" height="28" rx="6" fill="#5c5853"/>
+</svg></section>
+
+<section>
+  <h2>Screenshot</h2>
+  <div class="cards">
+    <div class="shot"><!-- SCREENSHOT-1: sostituisci con <img src="../screenshots/zoom.png" alt="..."> -->Screenshot in arrivo: lo zoom sul pannello</div>
+    <div class="shot"><!-- SCREENSHOT-2 -->Screenshot in arrivo: le impostazioni</div>
+  </div>
+</section>
+
+<section>
+  <h2>Cosa c'è dentro</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="tag">Consigliata</span>
+      <h3>Estensione "Cinnamon-zoom (pannello)"</h3>
+      <p>Aggiunge gli effetti alle icone già presenti nel tuo pannello: Elenco finestre raggruppate, lanciatori, menu, area di notifica e orologio. Non cambia il pannello, lo rende solo "vivo".</p>
+    </div>
+    <div class="card">
+      <span class="tag">Facoltativo</span>
+      <h3>Applet "Cinnamon-zoom"</h3>
+      <p>Un dock a parte in stile Plank, con app fissate, punti per le finestre aperte e menu.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Cosa fa</h2>
+  <ul class="features">
+    <li><b>Zoom</b>L'icona sotto il puntatore cresce di più, le vicine un po' meno, come in Plank.</li>
+    <li><b>Effetto "allarga"</b>Le icone vicine si spostano per fare spazio invece di sovrapporsi.</li>
+    <li><b>Rimbalzo</b>Quando avvii un'app dal pannello e quando un'app chiede attenzione.</li>
+    <li><b>Ogni pannello</b>In basso, in alto o laterale, anche su più pannelli.</li>
+    <li><b>Regolabile</b>Tutte le icone o solo le app; ingrandimento, ampiezza, durata e altezza del rimbalzo.</li>
+    <li><b>Sopra le finestre</b>Le icone ingrandite escono dal pannello come in Plank, e i clic funzionano come sempre.</li>
+  </ul>
+</section>
+
+<section id="installazione">
+  <h2>Installazione</h2>
+  <ol>
+    <li><a href="../downloads/cinnamon-zoom.zip" download>Scarica lo zip</a> e scompattalo (tasto destro &gt; Estrai qui).</li>
+    <li>Apri un terminale nella cartella <code>cinnamon-zoom</code> e lancia:
+<pre><code>./install.sh</code></pre></li>
+    <li><b>Estensione:</b> Impostazioni di sistema &gt; <b>Estensioni</b>, seleziona "Cinnamon-zoom (pannello)" e premi <b>+</b>. L'ingranaggio apre le impostazioni.</li>
+    <li><b>Applet (facoltativo):</b> tasto destro sul pannello &gt; <b>Applet</b>, cerca "Cinnamon-zoom" e premi <b>+</b>.</li>
+  </ol>
+  <p>Consiglio per l'aspetto da Mac: un pannello in basso alto 40–56 px, con l'Elenco finestre raggruppate al centro.</p>
+</section>
+
+<section>
+  <h2>Disinstallare</h2>
+  <p>Disattiva l'estensione (e rimuovi l'applet), poi:</p>
+<pre><code>rm -rf ~/.local/share/cinnamon/extensions/cinnamon-zoom-panel@ugeen65
+rm -rf ~/.local/share/cinnamon/applets/cinnamon-zoom@ugeen65</code></pre>
+</section>
+
+<section>
+  <h2>Se qualcosa non va</h2>
+  <p>Gli errori finiscono in <code>~/.xsession-errors</code>. Puoi vederli anche con Looking Glass: premi Alt+F2, scrivi <code>lg</code> e apri la scheda <b>Log</b>.</p>
+<pre><code>grep -i "cinnamon-zoom" ~/.xsession-errors | tail -30</code></pre>
+  <p>Limite noto: con più monitor, se il pannello confina con un altro schermo, lo zoom può risultare tagliato.</p>
+  <p>Hai trovato un problema? <a href="https://github.com/ugeen65/cinnamon-zoom/issues">Segnalalo su GitHub</a>.</p>
+</section>
+</main>
+<footer><div class="wrap">Abbellimenti gratuiti per il desktop Cinnamon (Linux Mint e altre distribuzioni) · fatti da ugeen65 · codice su <a href="https://github.com/ugeen65/cinnamon-zoom">GitHub</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+    "uuid": "cinnamon-zoom@ugeen65",
+    "name": "Cinnamon-zoom",
+    "description": "Dock in stile Plank/macOS nel pannello di Cinnamon: zoom delle icone al passaggio del mouse, rimbalzo all'avvio, indicatori delle finestre aperte.",
+    "version": "0.1.0",
+    "role": "panellauncher",
+    "max-instances": 1,
+    "cinnamon-version": ["5.8", "6.0", "6.2", "6.4", "6.6"]
+}

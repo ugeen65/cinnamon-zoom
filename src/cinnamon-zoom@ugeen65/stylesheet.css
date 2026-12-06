@@ -1,0 +1,38 @@
+/* Cinnamon-zoom: stile del dock */
+.cinnamon-zoom-applet {
+    padding: 0;
+    margin: 0;
+}
+
+.cinnamon-zoom-box {
+    padding: 2px 8px;
+}
+
+.cinnamon-zoom-box.cinnamon-zoom-bg {
+    background-color: rgba(30, 30, 30, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 14px;
+}
+
+.cinnamon-zoom-item {
+    padding: 0;
+}
+
+.cinnamon-zoom-dots {
+    spacing: 3px;
+}
+
+.cinnamon-zoom-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.cinnamon-zoom-dot-active {
+    background-color: rgba(120, 190, 255, 1);
+}
+
+.cinnamon-zoom-dot-hidden {
+    background-color: transparent;
+}
