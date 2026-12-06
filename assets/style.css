@@ -45,3 +45,6 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;color:v
 @keyframes z4{0%,40%,100%{transform:scale(1)}60%{transform:scale(1.25)}80%{transform:scale(1.6)}}
 @keyframes z5{0%,60%,100%{transform:scale(1)}80%{transform:scale(1.25)}90%{transform:scale(1.1)}}
 @media (prefers-reduced-motion:reduce){.dock .ic{animation:none}}
+.shot-ok{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;display:flex;flex-direction:column;justify-content:center}
+.shot-ok img{width:100%;height:auto;border-radius:8px;display:block}
+.shot-ok figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem;text-align:center}
