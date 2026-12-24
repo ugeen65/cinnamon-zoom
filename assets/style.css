@@ -48,3 +48,4 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;color:v
 .shot-ok{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;display:flex;flex-direction:column;justify-content:center}
 .shot-ok img{width:100%;height:auto;border-radius:8px;display:block}
 .shot-ok figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem;text-align:center}
+@media (max-width:600px){header.top .wrap{flex-wrap:wrap}nav{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}nav a{margin-left:0}}
