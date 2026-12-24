@@ -1,8 +1,33 @@
-# Abbellimenti per Cinnamon
+# Cinnamon Embellishments · Abbellimenti per Cinnamon
 
-**🌐 Sito: [ugeen65.github.io/cinnamon-zoom](https://ugeen65.github.io/cinnamon-zoom/)**
+**🌐 Website / Sito: [ugeen65.github.io/cinnamon-zoom](https://ugeen65.github.io/cinnamon-zoom/)**
 
-## Cinnamon-zoom
+[English](#english) · [Italiano](#italiano)
+
+## English
+
+### Cinnamon-zoom
+
+Plank-style effects for the Cinnamon panel: icons zoom when you hover over them and bounce when an app launches.
+
+- Page: https://ugeen65.github.io/cinnamon-zoom/cinnamon-zoom/
+- Download: [downloads/cinnamon-zoom.zip](downloads/cinnamon-zoom.zip)
+- Source code: [src/](src/)
+
+### Repository layout
+
+- `index.html`, `cinnamon-zoom/`, `assets/`: the website (static pages, served by GitHub Pages)
+- `downloads/`: the zip files to download
+- `screenshots/`: the images used on the pages
+- `src/`: the code of the extension and the applet
+
+To add a new embellishment: copy the `cinnamon-zoom/` folder under a new name, change the text, put the zip in `downloads/` and add a card to `index.html`.
+
+---
+
+## Italiano
+
+### Cinnamon-zoom
 
 Effetti in stile Plank per il pannello di Cinnamon: zoom delle icone al passaggio del mouse e rimbalzo all'avvio delle app.
 
@@ -10,7 +35,7 @@ Effetti in stile Plank per il pannello di Cinnamon: zoom delle icone al passaggi
 - Download: [downloads/cinnamon-zoom.zip](downloads/cinnamon-zoom.zip)
 - Codice sorgente: [src/](src/)
 
-## Come è fatto il repository
+### Come è fatto il repository
 
 - `index.html`, `cinnamon-zoom/`, `assets/`: il sito (pagine fisse, servite da GitHub Pages)
 - `downloads/`: gli zip da scaricare
@@ -18,3 +43,4 @@ Effetti in stile Plank per il pannello di Cinnamon: zoom delle icone al passaggi
 - `src/`: il codice dell'estensione e dell'applet
 
 Per aggiungere un nuovo abbellimento: copia la cartella `cinnamon-zoom/` con un nuovo nome, cambia i testi, metti lo zip in `downloads/` e aggiungi una scheda in `index.html`.
+
